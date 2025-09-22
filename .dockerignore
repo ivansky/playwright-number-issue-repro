@@ -1,0 +1,12 @@
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
+node_modules
+/playwright-tests/test-results/
+/playwright-tests/playwright-report/
+/playwright-tests/blob-report/
+/playwright-tests/playwright/.cache/
+/playwright-tests/tests-output/

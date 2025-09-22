@@ -1,0 +1,21 @@
+{
+  "name": "playwright-number-issue-test",
+  "private": true,
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "fe": "pnpm --filter 'nuxt-app'",
+    "fe:build": "pnpm fe build",
+    "fe:dev": "pnpm fe dev",
+    "fe:generate": "pnpm fe generate",
+    "fe:preview": "pnpm fe preview",
+    "e2e": "pnpm --filter 'e2e'",
+    "e2e:build": "pnpm e2e build",
+    "e2e:test": "pnpm e2e test",
+    "e2e:test-built": "pnpm e2e test-built",
+    "e2e:ui": "pnpm e2e ui",
+    "e2e:show-report": "pnpm --filter 'e2e' exec playwright show-report"
+  },
+  "packageManager": "pnpm@10.15.1",
+  "devDependencies": {}
+}
